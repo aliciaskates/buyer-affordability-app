@@ -1,0 +1,2 @@
+statsmodels>=0.14
+xlrd>=2.0
