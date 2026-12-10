@@ -1,2 +1,0 @@
-income_growth,n_months,price_f10,price_f50,price_f90,latest_rate,latest_rate_date,zillow_last_month,arima_order,backtest_order,backtest_income_growth,rate_2025,rate_2026
-0.04329939793856541,320,0.9806315285131454,1.0043732357665351,1.0295642708012243,7.21,2026-11-25,2026-10,"(1, 1, 2)","(1, 1, 2)",0.040223723867420125,6.595094339622642,6.573404255319149
