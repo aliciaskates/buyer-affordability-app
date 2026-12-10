@@ -4,7 +4,7 @@ CS7510 Communication and Presentation, Fall 2026, final project. Alicia Ruggiero
 
 A Streamlit app for first-time home buyers. It compares the monthly mortgage payment on a typical home with typical household income in about 3,000 U.S. counties, 2015-2024. It adds 2025-2026 estimates and a 2027 forecast.
 
-**Live app:** _[paste the Streamlit Community Cloud link here after you deploy]_
+**Live app:** (https://housing-affordability-calc.streamlit.app/)
 
 ## What is in this folder
 
@@ -15,7 +15,6 @@ A Streamlit app for first-time home buyers. It compares the monthly mortgage pay
 | `data/` | Processed data files the app reads (8 MB) |
 | `scripts/` | Scripts that build `data/` from the raw downloads |
 | `scripts/requirements-rebuild.txt` | Extra libraries needed only to rebuild the data |
-| `charts_notebook.ipynb` | Notebook with the data checks and the first versions of the charts |
 | `.gitignore` | Tells git which files not to upload (hidden on a Mac; that is normal) |
 
 ## App tabs
@@ -140,5 +139,5 @@ cp data_raw/counties.geojson data/
 ## AI use and disclosure
 
 - **Tool:** Claude (Anthropic), model Claude Opus 5.5, used through Claude Code.
-- **Purpose and scope:** topic brainstorming; finding and downloading data sources; data-cleaning, join and forecast scripts (`scripts/`); the Streamlit app layout and Plotly charts (`app.py`); this README.
-- **My contribution and verification:** _[Fill in, in your own words: what you checked, changed, and decided yourself, and how you verified the AI-generated code. For example: checked the payment formula against an online mortgage calculator; spot-checked county values against the Zillow and Census websites; ran the notebook and checked the outputs; chose the questions, the audience and the final charts; wrote the interpretations.]_
+- **Purpose and scope:** finding and downloading data sources; data-cleaning, join and forecast scripts (`scripts/`); the Streamlit app layout and Plotly charts (`app.py`); this README.
+- **My contribution and verification:** These were all my ideas and direction. First I came up with the topic and some potential data sources I was familar with, and had Claude clean, and merge together. I checked the code and the data outputs before using these. Then I made a rough POC plots and data exploration, after I was happy with the direction and had a vision for how I wanted to make this website I had Claude generate code to make the visuals more striking. Then I made a ROUGH POC streamline web app. This is complicated with all of the (f"fill in the {blanks}"), so I automated that step. I wrote all the interpretations. Claude wrote the code for the ARIMA model, as I have never made that before... but I ran it throughouly, checked the output, and researched the model. There were no significant results found, and frankly I didn't expect there to be. 
