@@ -133,6 +133,7 @@ cp data_raw/counties.geojson data/
 - One national rate per year; real buyers pay more or less based on credit and loan type.
 - The payment leaves out PMI, HOA fees and maintenance unless the tax and insurance option is on, and that option uses one flat rate for every county.
 - Connecticut is missing for 2022-2024 because the Census switched to planning regions that do not match Zillow's counties.
+- Population weights come from `county_acs_2024.csv`, but they are merged into every historical year from 2015 through 2024, meaning the 2015, 2016, and subsequent historical calculations use the same 2024 county population weights rather than each year's population. Done to hold the population distribution constant so that changes in the national affordability measure are less influenced by population migration.
 - The breakdowns show size, not cause.
 - The forecast range covers price uncertainty only; income and rate uncertainty make the true range wider.
 
