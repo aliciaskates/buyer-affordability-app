@@ -136,9 +136,3 @@ cp data_raw/counties.geojson data/
 - Population weights come from `county_acs_2024.csv`, but they are merged into every historical year from 2015 through 2024, meaning the 2015, 2016, and subsequent historical calculations use the same 2024 county population weights rather than each year's population. Done to hold the population distribution constant so that changes in the national affordability measure are less influenced by population migration.
 - The breakdowns show size, not cause.
 - The forecast range covers price uncertainty only; income and rate uncertainty make the true range wider.
-
-## AI use and disclosure
-
-- **Tool:** Claude (Anthropic), model Claude Opus 5.5, used through Claude Code.
-- **Purpose and scope:** finding and downloading data sources; data-cleaning, join and forecast scripts (`scripts/`); the Streamlit app layout and Plotly charts (`app.py`); this README.
-- **My contribution and verification:** These were all my ideas and direction. First I came up with the topic and some potential data sources I was familar with, and had Claude clean, and merge together. I checked the code and the data outputs before using these. Then I made a rough POC plots and data exploration, after I was happy with the direction and had a vision for how I wanted to make this website I had Claude generate code to make the visuals more striking. Then I made a ROUGH POC streamline web app. This is complicated with all of the (f"fill in the {blanks}"), so I automated that step. I wrote all the interpretations. Claude wrote the code for the ARIMA model, as I have never made that before... but I ran it throughouly, checked the output, and researched the model. There were no significant results found, and frankly I didn't expect there to be. 
