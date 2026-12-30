@@ -30,56 +30,6 @@ A Streamlit app for first-time home buyers. It compares the monthly mortgage pay
 
 The sidebar settings (down payment, tax and insurance) change every tab.
 
-## Run the app on your computer
-
-1. Install Python 3.11 or later.
-2. Open a terminal in this folder and install the libraries:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. Start the app:
-
-   ```bash
-   streamlit run app.py
-   ```
-
-4. The app opens at http://localhost:8501. To stop it, press Control+C in the terminal.
-
-## Deploy the app online (Streamlit Community Cloud, free)
-
-You need a free GitHub account. You do not need to use git commands.
-
-**Step 1. Put the folder on GitHub**
-
-1. Sign in at https://github.com.
-2. Click **+** (top right), then **New repository**.
-3. Name it `housing-affordability-app`. Choose **Public**. Leave the other options alone. Click **Create repository**.
-4. On the next page, click **uploading an existing file**.
-5. Open this folder in Finder. Select everything inside it (`app.py`, `requirements.txt`, `README.md`, `charts_notebook.ipynb`, and the `data` and `scripts` folders). Drag them onto the GitHub page.
-6. Wait for every file to finish uploading. Then click **Commit changes**.
-7. Check that the repository shows `app.py` and `requirements.txt` at the top level, not inside another folder.
-
-**Step 2. Deploy on Streamlit**
-
-1. Go to https://share.streamlit.io and sign in with GitHub. Allow access when it asks.
-2. Click **Create app**, then choose to deploy from GitHub.
-3. Fill in:
-   - Repository: `your-username/housing-affordability-app`
-   - Branch: `main`
-   - Main file path: `app.py`
-   - App URL: pick a short name, for example `housing-affordability`
-4. Click **Deploy**. The first start takes a few minutes while it installs the libraries.
-5. Copy the app link and paste it at the top of this README and in your report.
-
-**If something goes wrong**
-
-- **"ModuleNotFoundError":** `requirements.txt` is missing or not at the top level of the repository.
-- **"FileNotFoundError: data/...":** the `data` folder did not upload, or it is inside another folder.
-- **To update the app:** upload the changed file to GitHub again (**Add file**, then **Upload files**). The app picks up the change within a minute.
-- **The app shows old numbers after you upload new data files:** the app keeps data in memory. In your Streamlit dashboard (https://share.streamlit.io), open the app's menu and click **Reboot app**.
-
 ## Rebuild the data (optional)
 
 The raw downloads are not included because of their size (272 MB). To rebuild `data/`, download these files into a folder named `data_raw/` next to `app.py`:
