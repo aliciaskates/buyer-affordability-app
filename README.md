@@ -30,7 +30,7 @@ A Streamlit app for first-time home buyers. It compares the monthly mortgage pay
 
 The sidebar settings (down payment, tax and insurance) change every tab.
 
-## Rebuild the data (optional)
+## Rebuild the data
 
 The raw downloads are not included because of their size (272 MB). To rebuild `data/`, download these files into a folder named `data_raw/` next to `app.py`:
 
@@ -44,27 +44,6 @@ The raw downloads are not included because of their size (272 MB). To rebuild `d
 | `acs5_2024_b01003.dat`, `acs5_2024_b25003.dat`, `acs5_2024_b25070.dat` | Census ACS 2020-2024 5-year table-based summary files: https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/ |
 | `counties.geojson` | https://raw.githubusercontent.com/plotly/datasets/master/geojson-counties-fips.json |
 
-Then run, in this order:
-
-```bash
-pip install -r scripts/requirements-rebuild.txt
-```
-
-```bash
-python scripts/build_affordability.py data_raw data
-```
-
-```bash
-python scripts/build_extras.py data_raw data
-```
-
-```bash
-python scripts/build_forecast.py data_raw data
-```
-
-```bash
-cp data_raw/counties.geojson data/
-```
 
 ## Method in brief
 
